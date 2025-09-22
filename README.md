@@ -47,7 +47,7 @@ To run this project locally, follow these steps:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/uditpadhan98/CampusRecover.git
+git clone https://github.com/ShivSunder0006/CampusRecover.git
 cd campusRecover
 ```
 
